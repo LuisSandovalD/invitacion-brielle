@@ -20,3 +20,10 @@ npx vercel --prod
 ```
 
 El comando mostrará el enlace público al finalizar.
+
+
+## Personalización y vista previa
+
+Edita el contenido en el archivo [index.html](index.html) y ábrelo en el navegador. Comprueba que el texto sea legible y que los enlaces funcionen tanto en móvil como en escritorio.
+
+Antes de compartir la URL pública, revisa qué datos del evento quieres mantener visibles.
